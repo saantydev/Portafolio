@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Santiago Bernal Conde</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header-transparent">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" href="#hero">saantydev</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Habilidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section d-flex align-items-center justify-content-center position-relative overflow-hidden" data-parallax="0.3">
+            <div class="hero-overlay position-absolute w-100 h-100" data-parallax="0.1"></div>
+            <div class="hero-content text-center position-relative" style="z-index: 2;">
+                <div class="container-fluid px-4">
+                    <div class="hero-name text-center mb-3">
+                        <span class="name-small text-light fw-normal" style="font-size: 1.2rem; letter-spacing: 0.1em;">saantydev</span>
+                    </div>
+                    <h2 class="hero-subtitle display-1 fw-bold mb-5 text-white typing-effect" id="typing-text">WEB DEVELOPER</h2>
+                    <p class="hero-description lead mb-5 fs-5 lh-base text-light" data-aos="fade-in" data-aos-delay="600" style="max-width: 700px; margin: 0 auto; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">Especializado en crear experiencias web modernas y funcionales con tecnologías como HTML, CSS, Python, JavaScript, React, PHP, Django, Arduino y más.</p>
+                    <a href="#contact" class="cta-button btn btn-lg px-5 py-3" data-aos="zoom-in" data-aos-delay="800" role="button" aria-label="Ir a la sección de contacto">Contáctame</a>
+                </div>
+            </div>
+            <div class="floating-elements position-absolute w-100 h-100" style="z-index: 0;" data-parallax="0.05">
+                <div class="floating-circle circle-1" aria-hidden="true"></div>
+                <div class="floating-circle circle-2" aria-hidden="true"></div>
+                <div class="floating-circle circle-3" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section position-relative overflow-hidden">
+            <div class="skills-bg-pattern position-absolute w-100 h-100"></div>
+            <div class="container position-relative" style="z-index: 1;">
+                <h2 class="text-center mb-5 display-4 fw-bold">Mis Habilidades</h2>
+
+                <!-- Lenguajes de Programación -->
+                <div class="skill-category mb-5">
+                    <h3 class="text-center mb-4 text-accent fw-semibold">💻 Lenguajes de Programación</h3>
+                    <div class="skills-grid d-flex flex-wrap justify-content-center gap-4">
+                        <div class="skill-card">
+                            <i class="fab fa-html5"></i>
+                            <h3>HTML</h3>
+                            <p>Estructura web semántica</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-css3-alt"></i>
+                            <h3>CSS</h3>
+                            <p>Diseños responsivos</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-js-square"></i>
+                            <h3>JavaScript</h3>
+                            <p>Interactividad web</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-python"></i>
+                            <h3>Python</h3>
+                            <p>Backend y scripting</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-php"></i>
+                            <h3>PHP</h3>
+                            <p>Servidor web</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks y Librerías -->
+                <div class="skill-category mb-5">
+                    <h3 class="text-center mb-4 text-accent fw-semibold">🚀 Frameworks & Librerías</h3>
+                    <div class="skills-grid d-flex flex-wrap justify-content-center gap-4">
+                        <div class="skill-card">
+                            <i class="fab fa-react"></i>
+                            <h3>React</h3>
+                            <p>UI dinámicas</p>
+                        </div>
+                        <div class="skill-card">
+                            <i class="fab fa-python"></i>
+                            <h3>Django</h3>
+                            <p>Frameworks Python</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hardware y Electrónica -->
+                <div class="skill-category">
+                    <h3 class="text-center mb-4 text-accent fw-semibold">⚡ Hardware & Electrónica</h3>
+                    <div class="skills-grid d-flex flex-wrap justify-content-center gap-4">
+                        <div class="skill-card">
+                            <i class="fas fa-microchip"></i>
+                            <h3>Arduino</h3>
+                            <p>Electrónica</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section position-relative overflow-hidden">
+            <div class="projects-bg-overlay position-absolute w-100 h-100"></div>
+            <div class="container position-relative" style="z-index: 1;">
+                <h2 class="text-center mb-5 display-4 fw-bold">Proyectos Destacados</h2>
+                <div class="projects-grid row g-5 justify-content-center">
+                    <div class="project-card col-lg-5 col-md-6">
+                        <div class="project-preview mb-4">
+                            <img src="assets/images/datasnapLogo.png" alt="DataSnap Logo" class="img-fluid rounded-3 shadow-lg" style="max-height: 400px; width: auto; margin: 0 auto; display: block;">
+                        </div>
+                        <h3 class="h4 mb-3 fw-bold">DataSnap</h3>
+                        <p class="mb-4 text-secondary">Aplicación web donde el usuario puede subir bases de datos (archivos XLSX, CSV, SQL, JSON, TXT) y la IA que creamos la optimiza y deja perfecta para la descarga sin que el usuario sepa programar.</p>
+                        <a href="https://datasnap.escuelarobertoarlt.com/" target="_blank" class="project-link btn btn-lg px-4 py-2">Ver proyecto completo</a>
+                    </div>
+                    <div class="project-card col-lg-5 col-md-6">
+                        <div class="project-preview mb-4">
+                            <iframe src="https://safepet.com.ar/" width="100%" height="350" frameborder="0" class="rounded-3 shadow-lg"></iframe>
+                        </div>
+                        <h3 class="h4 mb-3 fw-bold">SafePet</h3>
+                        <p class="mb-4 text-secondary">Aplicación donde usuarios pueden publicar o ver mascotas perdidas, facilitando la búsqueda y recuperación de animales extraviados en la comunidad.</p>
+                        <a href="https://safepet.com.ar/" target="_blank" class="project-link btn btn-lg px-4 py-2">Ver proyecto completo</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section position-relative overflow-hidden">
+            <div class="contact-bg-pattern position-absolute w-100 h-100"></div>
+            <div class="container position-relative" style="z-index: 1;">
+                <h2 class="text-center mb-5 display-4 fw-bold">Contacto</h2>
+                <form id="contact-form" class="contact-form mx-auto">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container text-center">
+            <p class="mb-3">&copy; 2025 saantydev. Todos los derechos reservados.</p>
+            <div class="social-links d-flex justify-content-center gap-3">
+                <a href="https://github.com/saantydev/" class="text-decoration-none"><i class="fab fa-github fa-2x"></i></a>
+                <a href="#" class="text-decoration-none"><i class="fab fa-linkedin fa-2x"></i></a>
+                <a href="#" class="text-decoration-none"><i class="fab fa-twitter fa-2x"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
